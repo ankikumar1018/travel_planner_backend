@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.env
+*.venv
+venv/
+ENV/
+env/
+.vscode/
+.DS_Store
+Thumbs.db
+*.sqlite3
+planner/migrations/__pycache__/
+planner/migrations/*.pyc

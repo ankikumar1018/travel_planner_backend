@@ -1,0 +1,6 @@
+djangorestframework
+psycopg2-binary
+Faker
+django-debug-toolbar
+django-cors-headers
+drf-yasg
